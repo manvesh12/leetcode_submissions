@@ -2,28 +2,28 @@
 
 > Automatically updated after each accepted submission.
 
-Last updated: 2026-11-04 18:33 UTC
+Last updated: 2026-12-27 18:31 UTC
 
 ## Summary
 
 | Total | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 62 | 29 | 31 | 2 |
+| 63 | 30 | 31 | 2 |
 
 ## Topics
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 27 |
+| Array | 28 |
 | Dynamic Programming | 25 |
 | String | 20 |
 | Two Pointers | 13 |
 | Binary Tree | 10 |
 | Tree | 10 |
 | Depth-First Search | 9 |
+| Math | 8 |
 | Binary Search | 7 |
 | Hash Table | 7 |
-| Math | 7 |
 | Sliding Window | 7 |
 | Breadth-First Search | 6 |
 | Matrix | 5 |
@@ -112,6 +112,7 @@ Last updated: 2026-11-04 18:33 UTC
 | 1011 | [Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days/) | Medium | Array, Binary Search | java | [Code](./1011-capacity-to-ship-packages-within-d-days/1011-capacity-to-ship-packages-within-d-days.java) | 2026-08-28 |
 | 1025 | [Divisor Game](https://leetcode.com/problems/divisor-game/) | Easy | Math, Dynamic Programming, Brainteaser, Game Theory, Impartial Game | java | [Code](./1025-divisor-game/1025-divisor-game.java) | 2026-10-16 |
 | 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | Easy | Math, Dynamic Programming, Memoization | java | [Code](./1137-n-th-tribonacci-number/1137-n-th-tribonacci-number.java) | 2026-10-01 |
+| 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Easy | Array, Math | java | [Code](./1295-find-numbers-with-even-number-of-digits/1295-find-numbers-with-even-number-of-digits.java) | 2026-12-27 |
 | 1456 | [Maximum Number of Vowels in a Substring of Given Length](https://leetcode.com/problems/maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium | String, Sliding Window | java | [Code](./1456-maximum-number-of-vowels-in-a-substring-of-given-length/1456-maximum-number-of-vowels-in-a-substring-of-given-length.java) | 2026-09-11 |
 | 1616 | [Split Two Strings to Make Palindrome](https://leetcode.com/problems/split-two-strings-to-make-palindrome/) | Medium | Two Pointers, String | java | [Code](./1616-split-two-strings-to-make-palindrome/1616-split-two-strings-to-make-palindrome.java) | 2026-08-12 |
 | 4024 | [Nearest Available Drone](https://leetcode.com/problems/nearest-available-drone/) | Easy | - | java | [Code](./4024-nearest-available-drone/4024-nearest-available-drone.java) | 2026-08-17 |
