@@ -2,7 +2,7 @@
 
 > Automatically updated after each accepted submission.
 
-Last updated: 2026-12-27 18:31 UTC
+Last updated: 2026-12-28 18:26 UTC
 
 ## Summary
 
@@ -79,7 +79,7 @@ Last updated: 2026-12-27 18:31 UTC
 | 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array, Dynamic Programming | java | [Code](./118-pascals-triangle/118-pascals-triangle.java) | 2026-10-01 |
 | 119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | Easy | Array, Dynamic Programming | java | [Code](./119-pascals-triangle-ii/119-pascals-triangle-ii.java) | 2026-10-02 |
 | 120 | [Triangle](https://leetcode.com/problems/triangle/) | Medium | Array, Dynamic Programming | java | [Code](./120-triangle/120-triangle.java) | 2026-10-04 |
-| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array, Dynamic Programming | java | [Code](./121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock.java) | 2026-08-15 |
+| 121 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array, Dynamic Programming | java | [Code](./121-best-time-to-buy-and-sell-stock/121-best-time-to-buy-and-sell-stock.java) | 2026-12-28 |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | Two Pointers, String | java | [Code](./125-valid-palindrome/125-valid-palindrome.java) | 2026-08-11 |
 | 139 | [Word Break](https://leetcode.com/problems/word-break/) | Medium | Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search | java | [Code](./139-word-break/139-word-break.java) | 2026-10-14 |
 | 144 | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | Easy | Stack, Tree, Depth-First Search, Binary Tree | java | [Code](./144-binary-tree-preorder-traversal/144-binary-tree-preorder-traversal.java) | 2026-10-17 |
