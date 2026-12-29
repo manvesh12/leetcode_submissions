@@ -2,7 +2,7 @@
 
 > Automatically updated after each accepted submission.
 
-Last updated: 2026-12-28 18:26 UTC
+Last updated: 2026-12-29 18:01 UTC
 
 ## Summary
 
@@ -72,7 +72,7 @@ Last updated: 2026-12-28 18:26 UTC
 | 91 | [Decode Ways](https://leetcode.com/problems/decode-ways/) | Medium | String, Dynamic Programming | java | [Code](./91-decode-ways/91-decode-ways.java) | 2026-10-13 |
 | 94 | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | Easy | Stack, Tree, Depth-First Search, Binary Tree | java | [Code](./94-binary-tree-inorder-traversal/94-binary-tree-inorder-traversal.java) | 2026-10-17 |
 | 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | java | [Code](./100-same-tree/100-same-tree.java) | 2026-10-24 |
-| 101 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | java | [Code](./101-symmetric-tree/101-symmetric-tree.java) | 2026-11-02 |
+| 101 | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | java | [Code](./101-symmetric-tree/101-symmetric-tree.java) | 2026-12-29 |
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | Medium | Tree, Breadth-First Search, Binary Tree | java | [Code](./102-binary-tree-level-order-traversal/102-binary-tree-level-order-traversal.java) | 2026-10-18 |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | Easy | Tree, Depth-First Search, Breadth-First Search, Binary Tree | java | [Code](./104-maximum-depth-of-binary-tree/104-maximum-depth-of-binary-tree.java) | 2026-10-23 |
 | 110 | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | Easy | Tree, Depth-First Search, Binary Tree | java | [Code](./110-balanced-binary-tree/110-balanced-binary-tree.java) | 2026-11-04 |
